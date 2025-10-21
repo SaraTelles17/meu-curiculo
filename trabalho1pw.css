@@ -1,0 +1,63 @@
+#geral{
+    width: 1000px;
+    margin: auto;
+    background-color: rgb(197, 94, 47);
+    color: #333333;
+    border: 1px solid #cccccc;
+
+}
+
+#cabecalho, #esquerda, #conteudo, #rodape, #direita {
+    padding: 10px;
+}
+
+#cabecalho {
+    background-color: rgb(197, 94, 47);
+    text-align: center;
+    border-bottom: 1px solid rgb(216, 181, 25);
+    color: #dddddd;
+}
+
+#esquerda {
+    width: 250px;
+    float: left;
+    color: #dddddd;
+    border-right: 1px solid rgb(216, 181, 25);
+}
+
+#conteudo {
+    float: left;
+    width: 400px;
+    border-left: 1px solid rgb(216, 181, 25);
+    color: #dddddd;
+
+}
+#Nome {
+    text-align: center;
+}
+
+#direita {
+    float: right; 
+    width: 250px;
+    color: #dddddd;
+    border-left: 1px solid rgb(216, 181, 25);
+}
+
+#rodape {
+    clear: both;
+    background-color: rgb(197, 94, 47);
+    color:#dddddd;
+    border-top: 1px solid rgb(216, 181, 25);
+}
+
+#imagem {
+    display: block;
+    width: 150px;
+    height: 200px;
+    border: 2px solid rgb(216, 181, 25);
+    margin: auto;
+}
+
+#pontinhos{
+    align-items: center;
+}
